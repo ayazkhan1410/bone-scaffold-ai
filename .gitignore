@@ -1,0 +1,18 @@
+# Python and temporary files
+__pycache__/
+*.pyc
+*.tmp
+error.log
+~$*
+
+# Private: these contain the students' names and roll numbers
+Final Report.docx
+Final Report.pdf
+Bone_Scaffold_Colab.py
+
+# Local settings and secrets
+.env
+.env.*
+.claude/
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+rank,material,unit_cell,porosity,pore_size_um,strut_thickness_um,elastic_modulus_gpa,compressive_strength_mpa,tested_nearby
+1,Ti6Al4V,cubic,0.666476,475,300,11.9847,60.1821,yes
+2,Ti6Al4V,gyroid,0.65135,875,255,12.2849,60.0133,yes
+3,Ti6Al4V,diamond,0.639437,865,200,13.6962,61.2209,yes
+4,Ti6Al4V,primitive,0.59653,895,200,10.4306,77.6489,no

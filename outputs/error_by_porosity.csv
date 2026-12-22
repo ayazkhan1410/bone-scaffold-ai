@@ -1,0 +1,21 @@
+tested_on,porosity,target,n,r2,rmse,mae,median_error_pct
+synthetic held-out designs,40%-50%,elastic_modulus_gpa,69,0.988144,1.3637,0.54251,5.9429
+synthetic held-out designs,40%-50%,compressive_strength_mpa,69,0.938238,13.9997,6.63167,9.89982
+synthetic held-out designs,50%-60%,elastic_modulus_gpa,64,0.977322,1.45421,0.756034,9.71397
+synthetic held-out designs,50%-60%,compressive_strength_mpa,64,0.949261,9.95042,5.01037,8.34944
+synthetic held-out designs,60%-70%,elastic_modulus_gpa,71,0.978135,0.98475,0.579393,8.02425
+synthetic held-out designs,60%-70%,compressive_strength_mpa,71,0.955883,6.41535,3.55259,9.56878
+synthetic held-out designs,70%-80%,elastic_modulus_gpa,53,0.986213,0.405501,0.176253,7.43201
+synthetic held-out designs,70%-80%,compressive_strength_mpa,53,0.955665,3.68726,1.90456,9.23372
+synthetic held-out designs,80%-90%,elastic_modulus_gpa,34,0.971532,0.262617,0.111193,7.72802
+synthetic held-out designs,80%-90%,compressive_strength_mpa,34,0.966257,1.62734,0.828382,9.79623
+published experiments,40%-50%,elastic_modulus_gpa,8,-908.132,10.123,3.62334,21.7764
+published experiments,40%-50%,compressive_strength_mpa,8,0.929572,9.31384,8.97606,71.9029
+published experiments,50%-60%,elastic_modulus_gpa,7,0.893734,1.62431,0.645848,10.4841
+published experiments,50%-60%,compressive_strength_mpa,7,-7.35159,20.1539,10.5364,45.2382
+published experiments,60%-70%,elastic_modulus_gpa,8,-0.324517,3.48056,1.75263,12.6703
+published experiments,60%-70%,compressive_strength_mpa,8,0.72457,26.3816,14.1424,38.9389
+published experiments,70%-80%,elastic_modulus_gpa,13,0.948541,0.892582,0.480273,13.5445
+published experiments,70%-80%,compressive_strength_mpa,13,-6.08166,17.6471,12.9687,109.976
+published experiments,80%-90%,elastic_modulus_gpa,1,,0.0242445,0.0242445,24.0759
+published experiments,80%-90%,compressive_strength_mpa,1,,0.972033,0.972033,41.5399

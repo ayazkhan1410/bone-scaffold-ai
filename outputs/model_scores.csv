@@ -1,0 +1,31 @@
+model,tested_on,target,n,r2,rmse,mae,median_error_pct
+Gibson-Ashby formula,synthetic held-out designs,elastic_modulus_gpa,291,0.989536,0.904899,0.419994,6.44619
+Gibson-Ashby formula,synthetic held-out designs,compressive_strength_mpa,291,0.963841,7.68103,3.37383,8.52557
+Linear regression,synthetic held-out designs,elastic_modulus_gpa,291,0.959928,1.7708,0.839686,13.1739
+Linear regression,synthetic held-out designs,compressive_strength_mpa,291,0.947097,9.29079,4.51898,13.5498
+Polynomial regression,synthetic held-out designs,elastic_modulus_gpa,291,0.986112,1.04249,0.478206,7.41667
+Polynomial regression,synthetic held-out designs,compressive_strength_mpa,291,0.932603,10.4866,4.68308,14.9135
+Random forest,synthetic held-out designs,elastic_modulus_gpa,291,0.984912,1.08658,0.481368,7.78124
+Random forest,synthetic held-out designs,compressive_strength_mpa,291,0.950311,9.00416,3.98484,9.23372
+Neural network (MLP),synthetic held-out designs,elastic_modulus_gpa,291,0.988181,0.961686,0.449797,7.61377
+Neural network (MLP),synthetic held-out designs,compressive_strength_mpa,291,0.960922,7.98509,3.80105,12.437
+Gibson-Ashby formula,published experiments,elastic_modulus_gpa,37,-1.2205,5.60767,1.64056,15.0135
+Gibson-Ashby formula,published experiments,compressive_strength_mpa,37,0.624194,18.89,11.4916,48.8975
+Linear regression,published experiments,elastic_modulus_gpa,37,-1.39153,5.81962,1.47183,14.1048
+Linear regression,published experiments,compressive_strength_mpa,37,0.271366,26.303,15.994,51.9295
+Polynomial regression,published experiments,elastic_modulus_gpa,37,-1.241,5.63349,1.65964,13.0712
+Polynomial regression,published experiments,compressive_strength_mpa,37,-1.66968,50.3477,23.651,52.4484
+Random forest,published experiments,elastic_modulus_gpa,37,-0.804541,5.05522,1.45396,13.7496
+Random forest,published experiments,compressive_strength_mpa,37,0.625566,18.8555,11.5748,48.5362
+Neural network (MLP),published experiments,elastic_modulus_gpa,37,-0.964736,5.27484,1.59064,13.4013
+Neural network (MLP),published experiments,compressive_strength_mpa,37,-0.277335,34.8259,17.903,47.136
+Gibson-Ashby formula,independent experiments,elastic_modulus_gpa,15,-3.1492,8.80706,3.9962,22.309
+Gibson-Ashby formula,independent experiments,compressive_strength_mpa,15,0.525913,29.3015,24.0438,100.535
+Linear regression,independent experiments,elastic_modulus_gpa,15,-3.46858,9.13974,3.56748,11.0575
+Linear regression,independent experiments,compressive_strength_mpa,15,0.0690677,41.0601,35.0419,129.697
+Polynomial regression,independent experiments,elastic_modulus_gpa,15,-3.18746,8.84757,4.04121,14.9397
+Polynomial regression,independent experiments,compressive_strength_mpa,15,-2.44065,78.9371,54.1289,103.325
+Random forest,independent experiments,elastic_modulus_gpa,15,-2.37189,7.93937,3.53706,27.3221
+Random forest,independent experiments,compressive_strength_mpa,15,0.527531,29.2514,24.3258,109.976
+Neural network (MLP),independent experiments,elastic_modulus_gpa,15,-2.67126,8.28431,3.88215,16.0628
+Neural network (MLP),independent experiments,compressive_strength_mpa,15,-0.640415,54.5051,40.0426,118.773

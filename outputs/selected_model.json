@@ -1,0 +1,16 @@
+{
+  "fingerprint": "59e7f178c6231fcc7e0efc5c6da700f1a174668dfae5ad1dca7f13570e2248b1",
+  "name": "Random forest",
+  "typical_error_pct": {
+    "elastic_modulus_gpa": {
+      "PCL-HA": 24.894682400106447,
+      "PLA": 12.625434452143676,
+      "Ti6Al4V": 28.634986484106285
+    },
+    "compressive_strength_mpa": {
+      "PCL-HA": 92.04150312901965,
+      "PLA": 41.098772370780615,
+      "Ti6Al4V": 143.17018546475344
+    }
+  }
+}
